@@ -25,7 +25,6 @@
 #include <QTimer>
 #include <QStyle>
 #include <QScreen>
-#include <QDesktopWidget>
 
 #include "countdown.h"
 #include "qt-helper/qt-helper.h"
